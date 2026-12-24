@@ -1,0 +1,33 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE and local tooling
+.idea/
+.vscode/
+.run/
+*.iml
+
+# Logs, traces, local archives and uploaded documents
+logs/
+*.log
+*.zip
+llm-trace.jsonl
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db

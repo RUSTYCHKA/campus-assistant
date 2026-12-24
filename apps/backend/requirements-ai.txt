@@ -1,0 +1,5 @@
+# Тяжёлые ML-зависимости для эмбеддингов и реранкера.
+# Нужны только для индексации документов, RAG-поиска и оценки retrieval.
+# API, авторизация, CRUD и unit-тесты работают без них (см. requirements.txt).
+-r requirements.txt
+sentence-transformers==6.3.0
