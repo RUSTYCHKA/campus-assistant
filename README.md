@@ -231,7 +231,7 @@ Vite поднимется на <http://localhost:5173> и проксирует `
 ```powershell
 # backend: 22 unit-теста, AI-зависимости не требуются
 cd apps/backend
-pytest -q tests
+python -m pytest -q tests
 
 # frontend
 cd apps/frontend
@@ -263,6 +263,7 @@ campus-assistant/
 │   │   │   ├── schemas.py            # Pydantic-схемы
 │   │   │   └── seed.py               # локальные демо-аккаунты и тестовые записи
 │   │   ├── tests/                    # unit-тесты
+│   │   ├── pytest.ini                # pythonpath = . и testpaths = tests
 │   │   ├── Dockerfile
 │   │   ├── requirements.txt          # API и CRUD
 │   │   ├── requirements-ai.txt       # + sentence-transformers для RAG
